@@ -30,7 +30,7 @@ I have hands-on experience with **Python, SQL, C, C++, data analysis, and founda
 ## Experience
 ### Data Science Intern  
 **MedProdigy Innovations Pvt. Ltd., Bangalore**  
-*April 2023 – Present*
+*April 2023 – July 2023*
 
 - Performed data preprocessing, exploratory analysis, and feature preparation  
 - Assisted in building and evaluating machine learning models  
